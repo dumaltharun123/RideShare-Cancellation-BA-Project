@@ -1,0 +1,19 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="To-Be Dispatch" id="rs-to-be">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="400">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t1" value="Rider Requests&#xa;Ride" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="40" y="140" width="130" height="60" as="geometry"/></mxCell>
+        <mxCell id="t2" value="Dynamic Real-Time GPS&#xa;Match (&lt;2s Latency)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="220" y="140" width="150" height="60" as="geometry"/></mxCell>
+        <mxCell id="t3" value="Upfront Trip Details&#xa;Shown to Driver" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="420" y="140" width="150" height="60" as="geometry"/></mxCell>
+        <mxCell id="t4" value="Informed Accept or&#xa;Instant Auto Re-Dispatch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="620" y="140" width="150" height="60" as="geometry"/></mxCell>
+        <mxCell id="t5" value="Reliable Pickup (&lt;8%&#xa;Cancel Rate, 99.9% SLA)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="820" y="140" width="150" height="60" as="geometry"/></mxCell>
+        <mxCell id="te1" edge="1" parent="1" source="t1" target="t2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te2" edge="1" parent="1" source="t2" target="t3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te3" edge="1" parent="1" source="t3" target="t4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="te4" edge="1" parent="1" source="t4" target="t5"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
